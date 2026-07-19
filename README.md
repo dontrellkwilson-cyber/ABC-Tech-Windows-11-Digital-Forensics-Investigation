@@ -59,9 +59,9 @@ The analysis did not attempt to make a legal determination or assign intent. Eac
 
 ---
 
-# Phase 1: Autopsy Case Creation
+## Phase 1: Autopsy Case Creation
 
-## 1. Start a New Case
+### 1. Start a New Case
 
 I opened Autopsy and selected **New Case**. I used a single-user case so the evidence and case database would be stored locally in the assigned lab environment.
 
@@ -69,20 +69,20 @@ I opened Autopsy and selected **New Case**. I used a single-user case so the evi
 <tr>
 <td width="50%" valign="top">
 <img src="https://github.com/user-attachments/assets/528b537d-d38e-4db6-9b63-a199acd01aac"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy New Case start screen"
        width="100%">
 <p align="center"><em>Figure C-01: Autopsy New Case start screen.</em></p>
 </td>
 <td width="50%" valign="top">
  <img src="https://github.com/user-attachments/assets/239638c9-5590-4642-a340-5981c069b7f6"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy case name and base directory configuration"
        width="100%">
 <p align="center"><em>Figure C-02: Case name and base directory configuration.</em></p>
 </td>
 </tr>
 </table>
 
-## 2. Enter Case and Examiner Information
+### 2. Enter Case and Examiner Information
 
 The case information was entered and checked before continuing. The optional information screen was used to associate the examiner with the case.
 
@@ -90,20 +90,20 @@ The case information was entered and checked before continuing. The optional inf
 <tr>
 <td width="50%" valign="top">
 <img src="https://github.com/user-attachments/assets/4916dec8-9d25-4a9b-b85b-da86c3df0d8f"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy optional case and examiner information form"
        width="100%">
 <p align="center"><em>Figure C-03: Optional case and examiner information.</em></p>
 </td>
 <td width="50%" valign="top">
  <img src="https://github.com/user-attachments/assets/ac526e99-cb1a-48c7-a45c-69f39d66995c"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy host selection before adding the forensic data source"
        width="100%">
 <p align="center"><em>Figure C-04: Host selection before adding the data source.</em></p>
 </td>
 </tr>
 </table>
 
-## 3. Select the Evidence Type and Image
+### 3. Select the Evidence Type and Image
 
 Because the evidence was supplied as a segmented disk image, I selected **Disk Image or VM File**, browsed to `wgu_scenario.001`, and confirmed the path as `W:\wgu_scenario.001`.
 
@@ -111,13 +111,13 @@ Because the evidence was supplied as a segmented disk image, I selected **Disk I
 <tr>
 <td width="50%" valign="top">
 <img src="https://github.com/user-attachments/assets/f8779940-d7d7-46bc-8f96-3cc1dc94067e"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy Disk Image or VM File source-type selection"
        width="100%">
 <p align="center"><em>Figure C-05: Disk Image or VM File selected as the source type.</em></p>
 </td>
 <td width="50%" valign="top">
  <img src="https://github.com/user-attachments/assets/a913201c-76b0-4b1a-b1bf-0b4c3cfd0cb0"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy file browser selecting the wgu_scenario 001 forensic image"
        width="100%">
 <p align="center"><em>Figure C-06: Browsing to the supplied forensic image.</em></p>
 </td>
@@ -126,12 +126,12 @@ Because the evidence was supplied as a segmented disk image, I selected **Disk I
 
 <p align="center">
  <img src="https://github.com/user-attachments/assets/7d000375-f6b2-4c86-a811-0cb1ef29a81b"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy selected image path and America New York time-zone configuration"
        width="100%">
 </p>
 <p align="center"><em>Figure C-07: The selected image path and time-zone configuration.</em></p>
 
-## 4. Configure Ingest and Add the Source
+### 4. Configure Ingest and Add the Source
 
 I reviewed the ingest configuration and used the Recent Activity module to process common user and system artifacts. Autopsy added the data source and began analysis. The completion screen noted that the source was added while non-critical errors were encountered, so the case log would be the next place to review if those messages affected a required artifact.
 
@@ -139,13 +139,13 @@ I reviewed the ingest configuration and used the Recent Activity module to proce
 <tr>
 <td width="50%" valign="top">
 <img src="https://github.com/user-attachments/assets/ecb14f8f-5b10-4354-9686-2afb246b8901"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy ingest-module configuration with Recent Activity enabled"
        width="100%">
 <p align="center"><em>Figure C-08: Ingest configuration with Recent Activity enabled.</em></p>
 </td>
 <td width="50%" valign="top">
 <img src="https://github.com/user-attachments/assets/2c519821-529d-4f5e-8bb0-cc02a13e842a"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy confirmation that the forensic image was added and processing began"
        width="100%">
 <p align="center"><em>Figure C-09: The forensic image was added and processing began.</em></p>
 </td>
@@ -154,20 +154,20 @@ I reviewed the ingest configuration and used the Recent Activity module to proce
 
 ---
 
-# Phase 2: Evidence Identification Workflow
+## Phase 2: Evidence Identification Workflow
 
-## User Directory Review
+### User Directory Review
 
 I began with the `Users\Administrator` profile and reviewed common locations such as Desktop, Documents, Downloads, AppData, Pictures, and Recent. User-profile locations were important because they could contain planning documents, downloaded tools, browser databases, and deleted files.
 
 <p align="center">
    <img src="https://github.com/user-attachments/assets/740a1f51-d1ae-4aba-843c-ab3e2084293a"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying the Administrator user-profile directories"
        width="100%">
 </p>
 <p align="center"><em>Figure D-01: Review of the Administrator user directories.</em></p>
 
-## Deleted File Review
+### Deleted File Review
 
 The **Deleted Files** view was used to identify entries no longer available through the normal allocated file view. The Desktop folder was then reviewed directly to locate the deleted `secret.txt` artifact.
 
@@ -175,20 +175,20 @@ The **Deleted Files** view was used to identify entries no longer available thro
 <tr>
 <td width="50%" valign="top">
 <img src="https://github.com/user-attachments/assets/4b7f64bf-2d7e-4e01-bdd8-533baa9e697c"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy Deleted Files view used during evidence identification"
        width="100%">
 <p align="center"><em>Figure D-02: Deleted Files review.</em></p>
 </td>
 <td width="50%" valign="top">
 <img src="https://github.com/user-attachments/assets/5ee9cfe6-84ed-4860-98c7-f3a59e9707b0"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying the deleted secret txt file on the Administrator Desktop"
        width="100%">
 <p align="center"><em>Figure D-03: Deleted `secret.txt` located on the Administrator Desktop.</em></p>
 </td>
 </tr>
 </table>
 
-## Windows Event Log Review
+### Windows Event Log Review
 
 I navigated to `Windows\System32\winevt\Logs` and selected `Security.evtx` and `System.evtx`. These files were preserved as evidence sources for later event parsing and timeline review.
 
@@ -196,20 +196,20 @@ I navigated to `Windows\System32\winevt\Logs` and selected `Security.evtx` and `
 <tr>
 <td width="50%" valign="top">
 <img src="https://github.com/user-attachments/assets/e90a0150-4fe2-4755-9222-791452f38e72"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying Security evtx in the Windows event-log directory"
        width="100%">
 <p align="center"><em>Figure D-04: `Security.evtx` selected for login and access review.</em></p>
 </td>
 <td width="50%" valign="top">
  <img src="https://github.com/user-attachments/assets/c314b2fa-1a6e-4c20-874f-ca318629544a"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying System evtx in the Windows event-log directory"
        width="100%">
 <p align="center"><em>Figure D-05: `System.evtx` selected for system activity review.</em></p>
 </td>
 </tr>
 </table>
 
-## Executable and Browser Artifact Review
+### Executable and Browser Artifact Review
 
 The executable file view was used to locate `logger.exe` under the Administrator Downloads folder. Microsoft Edge cookie data and Prefetch records were also examined to document browser use.
 
@@ -217,13 +217,13 @@ The executable file view was used to locate `logger.exe` under the Administrator
 <tr>
 <td width="50%" valign="top">
 <img src="https://github.com/user-attachments/assets/a7e17c28-acff-4366-838b-f292a998da00"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy executable-file view displaying logger exe in the Administrator Downloads folder"
        width="100%">
 <p align="center"><em>Figure D-06: `logger.exe` selected in the executable file view.</em></p>
 </td>
 <td width="50%" valign="top">
  <img src="https://github.com/user-attachments/assets/1d5fd42c-5990-4e8b-81a1-2a8bfc4ccb27"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying the Microsoft Edge Cookies database"
        width="100%">
 <p align="center"><em>Figure D-07: Microsoft Edge cookie artifact review.</em></p>
 </td>
@@ -232,12 +232,12 @@ The executable file view was used to locate `logger.exe` under the Administrator
 
 <p align="center">
  <img src="https://github.com/user-attachments/assets/03e54b29-2299-46f9-b51e-9a643974fb1c"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying Microsoft Edge Prefetch records in Windows Prefetch"
        width="100%">
 </p>
 <p align="center"><em>Figure D-08: Microsoft Edge Prefetch records reviewed in `Windows\Prefetch`.</em></p>
 
-## Hardware and Thumbnail Review
+### Hardware and Thumbnail Review
 
 `setupapi.dev.log` was reviewed as a device and hardware installation log. The Windows Explorer thumbnail-cache databases were also inspected because cached thumbnails may preserve traces of visual files that were previously opened or displayed.
 
@@ -245,13 +245,13 @@ The executable file view was used to locate `logger.exe` under the Administrator
 <tr>
 <td width="50%" valign="top">
 <img src="https://github.com/user-attachments/assets/af96e06b-ced1-4eb1-8ab6-24e829d67ea9"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying setupapi dev log device-installation content"
        width="100%">
 <p align="center"><em>Figure D-09: Device installation log content.</em></p>
 </td>
 <td width="50%" valign="top">
  <img src="https://github.com/user-attachments/assets/0f24a115-a46c-402c-aeec-169098b1a22e"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying the Windows Explorer thumbnail-cache database"
        width="100%">
 <p align="center"><em>Figure D-10: Windows thumbnail-cache database review.</em></p>
 </td>
@@ -260,9 +260,9 @@ The executable file view was used to locate `logger.exe` under the Administrator
 
 ---
 
-# Phase 3: Documented Potential Evidence
+## Phase 3: Documented Potential Evidence
 
-## Evidence Summary
+### Evidence Summary
 
 | Evidence ID | Artifact | Source Location | Investigative Purpose | Caution |
 |---|---|---|---|---|
@@ -277,7 +277,7 @@ The executable file view was used to locate `logger.exe` under the Administrator
 | E-09 | `thumbcache_32.db` | `Users\Administrator\AppData\Local\Microsoft\Windows\Explorer` | Cached visual-file context | A thumbnail cache entry does not automatically prove ownership or intent. |
 | E-10 | Edge `History` | `Users\Administrator\AppData\Local\Microsoft\Edge\User Data\Default` | Browser-history and external-resource review | The database should be parsed to identify specific URLs and times. |
 
-## E-01: Security Event Log
+### E-01: Security Event Log
 
 `Security.evtx` was identified at:
 
@@ -289,12 +289,12 @@ The artifact is relevant because it may contain authentication, logon, account, 
 
 <p align="center">
    <img src="https://github.com/user-attachments/assets/78e2b796-37e7-4813-a3b1-60155eb67214"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying Security evtx as potential login and access evidence"
        width="100%">
 </p>
 <p align="center"><em>Figure E-01: `Security.evtx` selected as potential login and access evidence.</em></p>
 
-## E-02: Possible Planning Document
+### E-02: Possible Planning Document
 
 `todo.docx` was located in:
 
@@ -306,12 +306,12 @@ The file was documented because a task or planning document could provide contex
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f3197f2a-75ff-4002-8367-e47f4c6fe0fa"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying todo docx in the Administrator Documents folder"
        width="100%">
 </p>
 <p align="center"><em>Figure E-02: `todo.docx` located in the Administrator Documents folder.</em></p>
 
-## E-03: Possible Unauthorized Executable
+### E-03: Possible Unauthorized Executable
 
 `logger.exe` was found in:
 
@@ -323,12 +323,12 @@ The file was 8,192 bytes and was located in a user Downloads folder rather than 
 
 <p align="center">
  <img src="https://github.com/user-attachments/assets/464a2d77-4e3c-406b-9521-6f82d5556ce3"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying logger exe as a possible unauthorized executable"
        width="100%">
 </p>
 <p align="center"><em>Figure E-03: `logger.exe` documented as a possible unauthorized executable.</em></p>
 
-## E-04: Deleted Sensitive Text File
+### E-04: Deleted Sensitive Text File
 
 The strongest content-based artifact was the deleted file:
 
@@ -348,12 +348,12 @@ This content directly refers to confidential information, an external email dest
 
 <p align="center">
  <img src="https://github.com/user-attachments/assets/38b1eca6-8c9d-4565-a5a6-dadf0699767b"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying the recovered contents of deleted secret txt"
        width="100%">
 </p>
 <p align="center"><em>Figure E-04: Recovered contents of the deleted `secret.txt` file.</em></p>
 
-## E-05: System Event Log
+### E-05: System Event Log
 
 `System.evtx` was selected at:
 
@@ -365,12 +365,12 @@ This log can support the review of system startups, shutdowns, service activity,
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a88c7ae2-2f00-4d9b-aaa0-5d85daf42a2d"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying System evtx for system-activity analysis"
        width="100%">
 </p>
 <p align="center"><em>Figure E-05: `System.evtx` identified for system-activity analysis.</em></p>
 
-## E-06: Microsoft Edge Cookies
+### E-06: Microsoft Edge Cookies
 
 The Edge Cookies SQLite database was located at:
 
@@ -378,16 +378,16 @@ The Edge Cookies SQLite database was located at:
 Users\Administrator\AppData\Local\Microsoft\Edge\User Data\Default\Network\Cookies
 ```
 
-The visible cookie artifact referenced `scorecardresearch.com` and showed an access time of `2025-05-01 17:35:02 UTC`. This establishes browser interaction with that domain, but it is not evidence that company data was transferred. Cookie records are most useful when correlated with browsing history, downloads, cache entries, and network logs.
+The visible cookie artifact referenced `scorecardresearch.com` and showed an access time of `2025-05-01 17:35:02 UTC`. This documented browser storage associated with that domain, which may have resulted from direct browsing or third-party web content. It was not evidence that company data was transferred. Cookie records are most useful when correlated with browsing history, downloads, cache entries, and network logs.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/06e659d8-2343-4cff-815c-bec3e9d776b9"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying the Microsoft Edge Cookies database and visible cookie metadata"
        width="100%">
 </p>
 <p align="center"><em>Figure E-06: Microsoft Edge Cookies database documented in the user profile.</em></p>
 
-## E-07: Microsoft Edge Prefetch
+### E-07: Microsoft Edge Prefetch
 
 The selected Prefetch file was:
 
@@ -395,16 +395,16 @@ The selected Prefetch file was:
 Windows\Prefetch\MSEDGE.EXE-37D25FA8.pf
 ```
 
-The Prefetch artifact supports the conclusion that Microsoft Edge was executed on the workstation. The selected record showed a size of 9,414 bytes and a modified time of `2025-05-15 15:05:39 UTC`. Prefetch confirms execution context but does not establish which websites were visited or whether data was transmitted.
+The Prefetch artifact supports the conclusion that Microsoft Edge executed on the workstation. The selected record showed a size of 9,414 bytes and a modified time of `2025-05-15 15:05:39 UTC`. Prefetch supports application-execution analysis but does not establish which websites were visited or whether data was transmitted.
 
 <p align="center">
  <img src="https://github.com/user-attachments/assets/7db7c125-fad7-4cc0-ad9b-c03d737aa458"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying the Microsoft Edge Prefetch file and metadata"
        width="100%">
 </p>
 <p align="center"><em>Figure E-07: `MSEDGE.EXE-37D25FA8.pf` documented as browser-execution evidence.</em></p>
 
-## E-08: Device Installation Log
+### E-08: Device Installation Log
 
 The device installation log was located at:
 
@@ -412,16 +412,16 @@ The device installation log was located at:
 Windows\INF\setupapi.dev.log
 ```
 
-The log records hardware and driver installation activity and can support the investigation of attached devices. The screenshot confirms the file path, a size of 176,192 bytes, and readable installation-log content. A claim that a specific USB device was connected would require locating the related device instance ID, hardware ID, serial number, and installation timestamps within the log.
+The log records hardware and driver installation activity and can support the investigation of attached devices. The screenshot confirms the file path, a size of 176,192 bytes, and readable installation-log content. A claim that a specific removable device was installed or connected would require locating the related device instance ID, hardware ID, serial number, and installation timestamps within the log and correlating them with registry or event data.
 
 <p align="center">
  <img src="https://github.com/user-attachments/assets/481aa091-b47f-42ae-92f5-d88b73bef059"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying setupapi dev log for hardware and device review"
        width="100%">
 </p>
 <p align="center"><em>Figure E-08: `setupapi.dev.log` documented for hardware and device review.</em></p>
 
-## E-09: Thumbnail Cache Database
+### E-09: Thumbnail Cache Database
 
 The thumbnail cache artifact was located at:
 
@@ -429,16 +429,16 @@ The thumbnail cache artifact was located at:
 Users\Administrator\AppData\Local\Microsoft\Windows\Explorer\thumbcache_32.db
 ```
 
-The database was 1,048,576 bytes and was accessed on `2025-05-27 16:25:18 UTC`. Thumbnail databases can retain reduced-size images of files viewed in Windows Explorer. This evidence can help identify previously displayed images, including files that may later have been deleted, but the database must be parsed to connect a thumbnail to a specific source file.
+The database was 1,048,576 bytes and showed an accessed timestamp of `2025-05-27 16:25:18 UTC`. Thumbnail databases can retain reduced-size images generated when visual files are displayed in Windows Explorer. This evidence can help identify previously displayed images, including files that may later have been deleted, but the database must be parsed to connect a thumbnail to a specific source file.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/01fb1852-cafb-4043-a4ba-7667649c78b6"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying thumbcache 32 db as visual-cache evidence"
        width="100%">
 </p>
 <p align="center"><em>Figure E-09: `thumbcache_32.db` documented as visual-cache evidence.</em></p>
 
-## E-10: Microsoft Edge History
+### E-10: Microsoft Edge History
 
 The Edge History database was identified at:
 
@@ -446,18 +446,18 @@ The Edge History database was identified at:
 Users\Administrator\AppData\Local\Microsoft\Edge\User Data\Default\History
 ```
 
-The file was 229,376 bytes and had a modified time of `2025-05-15 19:01:02 UTC`. This SQLite database can contain visited URLs, visit counts, download information, and timestamps. The screenshot documents the source database, but the individual browsing records should be exported or queried before making a claim about a specific site or external service.
+The file was 229,376 bytes and had a modified time of `2025-05-15 19:01:02 UTC`. This SQLite database can contain visited URLs, visit counts, download information, and timestamps. The screenshot documents the source database, but individual browsing records should be parsed, exported, or queried before making a claim about a specific site, download, search, or external service.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/812f2a40-83bf-4ec2-bed1-5d2ce599460d"
-       alt="iPhone mobile forensic investigation evidence"
+       alt="Autopsy displaying the Microsoft Edge History SQLite database"
        width="100%">
 </p>
 <p align="center"><em>Figure E-10: Microsoft Edge History database documented for browsing analysis.</em></p>
 
 ---
 
-# Artifact Timestamp Summary
+## Artifact Timestamp Summary
 
 The following timestamps were visible in Autopsy. They are file-system or artifact timestamps and should not automatically be treated as the exact time of a user action.
 
@@ -474,7 +474,7 @@ The following timestamps were visible in Autopsy. They are file-system or artifa
 | `setupapi.dev.log` | Modified `2025-05-14 02:16:10 UTC` |
 | `thumbcache_32.db` | Modified `2025-04-22 23:33:37 UTC`; accessed `2025-05-27 16:25:18 UTC` |
 
-# Key Findings
+## Key Findings
 
 1. **A deleted file contained direct instructions involving confidential information.** The recovered `secret.txt` text referenced sending confidential data to an external email address and deleting evidence afterward.
 2. **A possible planning document was present.** `todo.docx` may provide additional context, but its contents must be reviewed before drawing conclusions.
@@ -483,13 +483,13 @@ The following timestamps were visible in Autopsy. They are file-system or artifa
 5. **Windows event logs were preserved for timeline reconstruction.** `Security.evtx` and `System.evtx` can support event-level review of authentication and system activity.
 6. **Hardware and visual-cache sources were available.** `setupapi.dev.log` and `thumbcache_32.db` could provide additional context if parsed for specific device or image records.
 
-# Overall Assessment
+## Overall Assessment
 
 The evidence supports ABC Tech's concern that the workstation may have been used in a manner inconsistent with company policy. The deleted `secret.txt` file is the strongest artifact because its contents explicitly mention confidential information and evidence deletion. `todo.docx`, `logger.exe`, browser artifacts, Windows event logs, hardware records, and thumbnail data add context and create several paths for further investigation.
 
 The evidence does **not** independently prove that confidential data was transmitted, identify the person who performed the activity, or confirm that `logger.exe` executed. A final determination would require correlation with email records, network traffic, endpoint logs, cloud activity, file-access auditing, and parsed event data.
 
-# Investigation Limitations
+## Investigation Limitations
 
 - The analysis was limited to the supplied forensic image.
 - No live-response data was collected from the original workstation.
@@ -500,7 +500,7 @@ The evidence does **not** independently prove that confidential data was transmi
 - File-system timestamps may reflect copying, extraction, restoration, or metadata changes rather than the precise time of user activity.
 - User intent cannot be determined from a single artifact.
 
-# Recommended Next Steps
+## Recommended Next Steps
 
 - Parse `Security.evtx` for relevant logon, account, process, and object-access events.
 - Parse `System.evtx` for service, driver, startup, shutdown, and device-related events.
@@ -513,7 +513,7 @@ The evidence does **not** independently prove that confidential data was transmi
 - Parse the thumbnail databases and correlate recovered thumbnails with original file paths.
 - Compare the workstation timeline with email, network, cloud, and data-loss prevention logs.
 
-# Evidence Handling Principles
+## Evidence Handling Principles
 
 The lab followed common digital forensics practices by analyzing a forensic image rather than changing the original workstation. The work emphasized documentation, repeatability, cautious interpretation, and separation between observed facts and investigative conclusions.
 
@@ -524,13 +524,13 @@ Guidance referenced in the supporting report includes:
 - SWGDE best practices for digital evidence collection
 - Autopsy Data Source Integrity documentation
 
-# Repository Structure
+## Repository Structure
 
 ```text
 ABC-Tech-Autopsy-Digital-Forensics-Lab/
 ├── README.md
 ├── docs/
-│   ├── ABC-Tech-Digital-Forensics-Incident-Report.docx
+│   ├── ABC-Tech-Digital-Forensics-Incident-Report.pdf
 │   └── ABC-Tech-Screenshot-Evidence-Packet.pdf
 └── images/
     ├── C-01-autopsy-new-case.png
@@ -540,12 +540,12 @@ ABC-Tech-Autopsy-Digital-Forensics-Lab/
     └── E-10-edge-history.png
 ```
 
-# Lab Documentation
+## Lab Documentation
 
 - **[ABC Tech Digital Forensics Incident Report](https://github.com/user-attachments/files/30164713/ABC-Tech-Digital-Forensics-Incident-Report.pdf)**
 - **[ABC Tech Screenshot Evidence Packet](https://github.com/user-attachments/files/30164726/ABC-Tech-Screenshot-Evidence-Packet.pdf)**
 
-# Conclusion
+## Conclusion
 
 This lab demonstrates a complete entry-level forensic workflow: creating a case, loading a disk image, navigating the file system, locating deleted data, identifying Windows and browser artifacts, documenting potential evidence, and explaining investigative limitations. The strongest result was the recovery of `secret.txt`, while the remaining artifacts provided supporting context and clear directions for deeper analysis.
 
