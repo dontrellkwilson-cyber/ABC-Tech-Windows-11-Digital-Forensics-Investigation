@@ -68,11 +68,15 @@ I opened Autopsy and selected **New Case**. I used a single-user case so the evi
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="images/C-01-autopsy-new-case.png" alt="Autopsy New Case start screen" width="100%">
+<img src="https://github.com/user-attachments/assets/528b537d-d38e-4db6-9b63-a199acd01aac"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure C-01: Autopsy New Case start screen.</em></p>
 </td>
 <td width="50%" valign="top">
-<img src="images/C-02-case-information.png" alt="Autopsy case information screen" width="100%">
+ <img src="https://github.com/user-attachments/assets/239638c9-5590-4642-a340-5981c069b7f6"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure C-02: Case name and base directory configuration.</em></p>
 </td>
 </tr>
@@ -85,11 +89,15 @@ The case information was entered and checked before continuing. The optional inf
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="images/C-03-optional-case-information.png" alt="Autopsy optional case information" width="100%">
+<img src="https://github.com/user-attachments/assets/4916dec8-9d25-4a9b-b85b-da86c3df0d8f"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure C-03: Optional case and examiner information.</em></p>
 </td>
 <td width="50%" valign="top">
-<img src="images/C-04-select-host.png" alt="Autopsy select host screen" width="100%">
+ <img src="https://github.com/user-attachments/assets/ac526e99-cb1a-48c7-a45c-69f39d66995c"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure C-04: Host selection before adding the data source.</em></p>
 </td>
 </tr>
@@ -102,18 +110,24 @@ Because the evidence was supplied as a segmented disk image, I selected **Disk I
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="images/C-05-select-data-source-type.png" alt="Disk Image or VM File data source type" width="100%">
+<img src="https://github.com/user-attachments/assets/f8779940-d7d7-46bc-8f96-3cc1dc94067e"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure C-05: Disk Image or VM File selected as the source type.</em></p>
 </td>
 <td width="50%" valign="top">
-<img src="images/C-06-browse-forensic-image.png" alt="Browsing to the forensic image" width="100%">
+ <img src="https://github.com/user-attachments/assets/a913201c-76b0-4b1a-b1bf-0b4c3cfd0cb0"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure C-06: Browsing to the supplied forensic image.</em></p>
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="images/C-07-selected-image-path.png" alt="Selected forensic image path" width="850">
+ <img src="https://github.com/user-attachments/assets/7d000375-f6b2-4c86-a811-0cb1ef29a81b"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure C-07: The selected image path and time-zone configuration.</em></p>
 
@@ -124,11 +138,15 @@ I reviewed the ingest configuration and used the Recent Activity module to proce
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="images/C-08-configure-ingest.png" alt="Autopsy configure ingest modules" width="100%">
+<img src="https://github.com/user-attachments/assets/ecb14f8f-5b10-4354-9686-2afb246b8901"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure C-08: Ingest configuration with Recent Activity enabled.</em></p>
 </td>
 <td width="50%" valign="top">
-<img src="images/C-09-data-source-added.png" alt="Autopsy data source added" width="100%">
+<img src="https://github.com/user-attachments/assets/2c519821-529d-4f5e-8bb0-cc02a13e842a"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure C-09: The forensic image was added and processing began.</em></p>
 </td>
 </tr>
