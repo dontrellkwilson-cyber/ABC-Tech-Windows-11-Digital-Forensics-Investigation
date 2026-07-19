@@ -288,7 +288,9 @@ Windows\System32\winevt\Logs\Security.evtx
 The artifact is relevant because it may contain authentication, logon, account, and access-related events. In this lab, the screenshot confirms the evidence path, file metadata, and selection inside Autopsy. A complete event-level finding would require parsing the log and documenting the event IDs, timestamps, accounts, and logon types involved.
 
 <p align="center">
-  <img src="images/E-01-security-evtx.png" alt="Security.evtx selected with metadata in Autopsy" width="900">
+   <img src="https://github.com/user-attachments/assets/78e2b796-37e7-4813-a3b1-60155eb67214"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure E-01: `Security.evtx` selected as potential login and access evidence.</em></p>
 
@@ -303,7 +305,9 @@ Users\Administrator\Documents\todo.docx
 The file was documented because a task or planning document could provide context about user actions. The visible metadata showed a file size of 6,238 bytes and timestamps associated with late May 2025. The screenshot establishes the file's existence and location, but the document contents must be reviewed before making a claim about intent.
 
 <p align="center">
-  <img src="images/E-02-todo-document.png" alt="todo.docx metadata in Autopsy" width="900">
+  <img src="https://github.com/user-attachments/assets/f3197f2a-75ff-4002-8367-e47f4c6fe0fa"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure E-02: `todo.docx` located in the Administrator Documents folder.</em></p>
 
@@ -318,7 +322,9 @@ Users\Administrator\Downloads\logger.exe
 The file was 8,192 bytes and was located in a user Downloads folder rather than a managed application directory. The name and location made it relevant to the investigation, but those facts alone do not prove that the file was executed, functioned as a keylogger, or performed a malicious action. Execution evidence should be correlated with Prefetch, Amcache, Shimcache, event logs, scheduled tasks, services, or endpoint telemetry.
 
 <p align="center">
-  <img src="images/E-03-logger-executable.png" alt="logger.exe metadata and source path in Autopsy" width="900">
+ <img src="https://github.com/user-attachments/assets/464a2d77-4e3c-406b-9521-6f82d5556ce3"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure E-03: `logger.exe` documented as a possible unauthorized executable.</em></p>
 
@@ -341,7 +347,9 @@ Delete any evidence afterwards and make sure to not get caught doing so.
 This content directly refers to confidential information, an external email destination, and deletion of evidence. The file was marked unallocated, which is consistent with a deleted artifact. It strongly supports the need for further investigation, but it does not prove that data was actually transmitted or identify who completed the action.
 
 <p align="center">
-  <img src="images/E-04-deleted-secret-text.png" alt="Recovered secret.txt contents in Autopsy" width="900">
+ <img src="https://github.com/user-attachments/assets/38b1eca6-8c9d-4565-a5a6-dadf0699767b"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure E-04: Recovered contents of the deleted `secret.txt` file.</em></p>
 
@@ -353,10 +361,12 @@ This content directly refers to confidential information, an external email dest
 Windows\System32\winevt\Logs\System.evtx
 ```
 
-This log can support review of system startups, shutdowns, service activity, driver events, and other operating-system changes. The screenshot confirms the artifact and source path. Specific incident conclusions would require documenting the event IDs and timestamps relevant to the suspected activity window.
+This log can support the review of system startups, shutdowns, service activity, driver events, and other operating system changes. The screenshot confirms the artifact and source path. Specific incident conclusions would require documenting the event IDs and timestamps relevant to the suspected activity window.
 
 <p align="center">
-  <img src="images/E-05-system-evtx.png" alt="System.evtx selected in Autopsy" width="900">
+  <img src="https://github.com/user-attachments/assets/a88c7ae2-2f00-4d9b-aaa0-5d85daf42a2d"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure E-05: `System.evtx` identified for system-activity analysis.</em></p>
 
@@ -371,7 +381,9 @@ Users\Administrator\AppData\Local\Microsoft\Edge\User Data\Default\Network\Cooki
 The visible cookie artifact referenced `scorecardresearch.com` and showed an access time of `2025-05-01 17:35:02 UTC`. This establishes browser interaction with that domain, but it is not evidence that company data was transferred. Cookie records are most useful when correlated with browsing history, downloads, cache entries, and network logs.
 
 <p align="center">
-  <img src="images/E-06-edge-cookies.png" alt="Microsoft Edge Cookies database metadata" width="900">
+  <img src="https://github.com/user-attachments/assets/06e659d8-2343-4cff-815c-bec3e9d776b9"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure E-06: Microsoft Edge Cookies database documented in the user profile.</em></p>
 
@@ -383,10 +395,12 @@ The selected Prefetch file was:
 Windows\Prefetch\MSEDGE.EXE-37D25FA8.pf
 ```
 
-The Prefetch artifact supports the conclusion that Microsoft Edge executed on the workstation. The selected record showed a size of 9,414 bytes and a modified time of `2025-05-15 15:05:39 UTC`. Prefetch confirms execution context but does not establish which websites were visited or whether data was transmitted.
+The Prefetch artifact supports the conclusion that Microsoft Edge was executed on the workstation. The selected record showed a size of 9,414 bytes and a modified time of `2025-05-15 15:05:39 UTC`. Prefetch confirms execution context but does not establish which websites were visited or whether data was transmitted.
 
 <p align="center">
-  <img src="images/E-07-edge-prefetch.png" alt="MSEDGE Prefetch file metadata" width="900">
+ <img src="https://github.com/user-attachments/assets/7db7c125-fad7-4cc0-ad9b-c03d737aa458"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure E-07: `MSEDGE.EXE-37D25FA8.pf` documented as browser-execution evidence.</em></p>
 
@@ -398,10 +412,12 @@ The device installation log was located at:
 Windows\INF\setupapi.dev.log
 ```
 
-The log records hardware and driver installation activity and can support investigation of attached devices. The screenshot confirms the file path, a size of 176,192 bytes, and readable installation-log content. A claim that a specific USB device was connected would require locating the related device instance ID, hardware ID, serial number, and installation timestamps within the log.
+The log records hardware and driver installation activity and can support the investigation of attached devices. The screenshot confirms the file path, a size of 176,192 bytes, and readable installation-log content. A claim that a specific USB device was connected would require locating the related device instance ID, hardware ID, serial number, and installation timestamps within the log.
 
 <p align="center">
-  <img src="images/E-08-setupapi-device-log.png" alt="setupapi.dev.log metadata in Autopsy" width="900">
+ <img src="https://github.com/user-attachments/assets/481aa091-b47f-42ae-92f5-d88b73bef059"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure E-08: `setupapi.dev.log` documented for hardware and device review.</em></p>
 
@@ -413,10 +429,12 @@ The thumbnail cache artifact was located at:
 Users\Administrator\AppData\Local\Microsoft\Windows\Explorer\thumbcache_32.db
 ```
 
-The database was 1,048,576 bytes and was accessed on `2025-05-27 16:25:18 UTC`. Thumbnail databases can retain reduced images representing files that were viewed through Windows Explorer. This evidence can help identify previously displayed images, including files that may later have been deleted, but the database must be parsed to connect a thumbnail to a specific source file.
+The database was 1,048,576 bytes and was accessed on `2025-05-27 16:25:18 UTC`. Thumbnail databases can retain reduced-size images of files viewed in Windows Explorer. This evidence can help identify previously displayed images, including files that may later have been deleted, but the database must be parsed to connect a thumbnail to a specific source file.
 
 <p align="center">
-  <img src="images/E-09-thumbnail-cache.png" alt="thumbcache_32.db metadata in Autopsy" width="900">
+  <img src="https://github.com/user-attachments/assets/01fb1852-cafb-4043-a4ba-7667649c78b6"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure E-09: `thumbcache_32.db` documented as visual-cache evidence.</em></p>
 
@@ -431,7 +449,9 @@ Users\Administrator\AppData\Local\Microsoft\Edge\User Data\Default\History
 The file was 229,376 bytes and had a modified time of `2025-05-15 19:01:02 UTC`. This SQLite database can contain visited URLs, visit counts, download information, and timestamps. The screenshot documents the source database, but the individual browsing records should be exported or queried before making a claim about a specific site or external service.
 
 <p align="center">
-  <img src="images/E-10-edge-history.png" alt="Microsoft Edge History database metadata" width="900">
+  <img src="https://github.com/user-attachments/assets/812f2a40-83bf-4ec2-bed1-5d2ce599460d"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure E-10: Microsoft Edge History database documented for browsing analysis.</em></p>
 
