@@ -161,7 +161,9 @@ I reviewed the ingest configuration and used the Recent Activity module to proce
 I began with the `Users\Administrator` profile and reviewed common locations such as Desktop, Documents, Downloads, AppData, Pictures, and Recent. User-profile locations were important because they could contain planning documents, downloaded tools, browser databases, and deleted files.
 
 <p align="center">
-  <img src="images/D-01-user-directories-review.png" alt="Administrator user directories in Autopsy" width="900">
+   <img src="https://github.com/user-attachments/assets/740a1f51-d1ae-4aba-843c-ab3e2084293a"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure D-01: Review of the Administrator user directories.</em></p>
 
@@ -172,11 +174,15 @@ The **Deleted Files** view was used to identify entries no longer available thro
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="images/D-02-deleted-files-review.png" alt="Autopsy Deleted Files view" width="100%">
+<img src="https://github.com/user-attachments/assets/4b7f64bf-2d7e-4e01-bdd8-533baa9e697c"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure D-02: Deleted Files review.</em></p>
 </td>
 <td width="50%" valign="top">
-<img src="images/D-03-suspicious-document-review.png" alt="Deleted secret.txt selected on the Desktop" width="100%">
+<img src="https://github.com/user-attachments/assets/5ee9cfe6-84ed-4860-98c7-f3a59e9707b0"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure D-03: Deleted `secret.txt` located on the Administrator Desktop.</em></p>
 </td>
 </tr>
@@ -189,11 +195,15 @@ I navigated to `Windows\System32\winevt\Logs` and selected `Security.evtx` and `
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="images/D-04-security-event-log-review.png" alt="Security.evtx review" width="100%">
+<img src="https://github.com/user-attachments/assets/e90a0150-4fe2-4755-9222-791452f38e72"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure D-04: `Security.evtx` selected for login and access review.</em></p>
 </td>
 <td width="50%" valign="top">
-<img src="images/D-05-system-event-log-review.png" alt="System.evtx review" width="100%">
+ <img src="https://github.com/user-attachments/assets/c314b2fa-1a6e-4c20-874f-ca318629544a"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure D-05: `System.evtx` selected for system activity review.</em></p>
 </td>
 </tr>
@@ -206,18 +216,24 @@ The executable file view was used to locate `logger.exe` under the Administrator
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="images/D-06-executable-file-review.png" alt="logger.exe selected in Autopsy" width="100%">
+<img src="https://github.com/user-attachments/assets/a7e17c28-acff-4366-838b-f292a998da00"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure D-06: `logger.exe` selected in the executable file view.</em></p>
 </td>
 <td width="50%" valign="top">
-<img src="images/D-07-edge-cookie-artifact-review.png" alt="Microsoft Edge cookie artifact" width="100%">
+ <img src="https://github.com/user-attachments/assets/1d5fd42c-5990-4e8b-81a1-2a8bfc4ccb27"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure D-07: Microsoft Edge cookie artifact review.</em></p>
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="images/D-08-edge-prefetch-review.png" alt="Microsoft Edge Prefetch review" width="900">
+ <img src="https://github.com/user-attachments/assets/03e54b29-2299-46f9-b51e-9a643974fb1c"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 </p>
 <p align="center"><em>Figure D-08: Microsoft Edge Prefetch records reviewed in `Windows\Prefetch`.</em></p>
 
@@ -228,11 +244,15 @@ The executable file view was used to locate `logger.exe` under the Administrator
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="images/D-09-device-install-log-review.png" alt="setupapi.dev.log text review" width="100%">
+<img src="https://github.com/user-attachments/assets/af96e06b-ced1-4eb1-8ab6-24e829d67ea9"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure D-09: Device installation log content.</em></p>
 </td>
 <td width="50%" valign="top">
-<img src="images/D-10-thumbnail-cache-review.png" alt="Windows thumbnail cache database review" width="100%">
+ <img src="https://github.com/user-attachments/assets/0f24a115-a46c-402c-aeec-169098b1a22e"
+       alt="iPhone mobile forensic investigation evidence"
+       width="100%">
 <p align="center"><em>Figure D-10: Windows thumbnail-cache database review.</em></p>
 </td>
 </tr>
